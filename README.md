@@ -1,4 +1,4 @@
-# Quality Assurance with Chai
+# Desafio QA Automation - Mocha & Chai
 
 Repositório dedicado aos estudos e exercícios práticos do curso **Quality Assurance with Chai**, da [freeCodeCamp](https://www.freecodecamp.org/).
 
